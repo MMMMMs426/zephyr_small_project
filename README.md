@@ -1,1 +1,3 @@
 # zephyr_small_project
+
+创建一个最简单的初始化的zephyr项目工程文件
